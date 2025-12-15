@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Available Cars - Car Rental</title>
+    <link rel="stylesheet" href="css/listing.css">
+</head>
+<body>
+    <header>
+        <h1>Available Cars</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="car-listing.html">Rent a Car</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="register.html">Register</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+         <h2>Choose Your Car</h2>
+        <div class="car-list">
+           
+            <div class="car-item">
+                <img src="images/ScorpioN.jpg" alt="Car 1">
+                <h3>Mahindra ScorpioN</h3>
+                <p>Price: ₹5000/day</p>
+                <p>Model: 2023</p>
+                <p>Availability: <span class="availability">Available</span></p>
+                <button class="btn book-car" data-car-id="1">Book Now</button>
+            </div>
+            <div class="car-item">
+                <img src="images/Exter.jpg" alt="Car 2">
+                <h3>Hyundai Exter</h3>
+                <p>Price: ₹3000/day</p>
+                <p>Model: 2023</p>
+                <p>Availability: <span class="availability">Available</span></p>
+                <button class="btn book-car" data-car-id="2">Book Now</button>
+            </div>
+            <div class="car-item">
+                <img src="images/Swift.jpg" alt="Car 3">
+                <h3>Maruti Swift</h3>
+                <p>Price: ₹2200/day</p>
+                <p>Model: 2024</p>
+                <p>Availability: <span class="Unavailable">Unavailable</span></p>
+                <button class="btn book-car" data-car-id="3" disabled>Book Now</button>
+            </div>
+           
+             <div class="car-item">
+                <img src="images/Altroz.jpg" alt="Car 4">
+                <h3>Tata Altoz</h3>
+                <p>Price: ₹2500/day</p>
+                <p>Model: 2024</p>
+                <p>Availability: <span class="availability">Available</span></p>
+                <button class="btn book-car" data-car-id="4">Book Now</button>
+            </div>
+            <div class="car-item">
+                <img src="images/i20.jpg" alt="Car 5">
+                <h3>Hyundai i20</h3>
+                <p>Price: ₹2000/day</p>
+                <p>Model: 2024</p>
+                <p>Availability: <span class="availability">Available</span></p>
+                <button class="btn book-car" data-car-id="5">Book Now</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Car Rental Service. All rights reserved.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
